@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using SQLite;
+using SQLiteNetExtensions.Attributes;
 
 
 namespace HaraAndradaIarinaLab7.Models
@@ -18,5 +19,8 @@ namespace HaraAndradaIarinaLab7.Models
         {
             get; set;
         }
+
+        [ForeignKey(typeof(Shop))]
+        public int ShopID { get; set; }
     }
 }
